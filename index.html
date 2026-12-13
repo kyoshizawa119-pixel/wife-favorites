@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#e75480">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="好きなもの">
+<title>好きなもの発売日アラート</title>
+<style>
+  :root{
+    --bg:#fdf3f6; --surface:#fffdfd; --ink:#33272b; --muted:#8a737b;
+    --pink:#e75480; --pink-soft:#fde7ee; --line:#f0d3dd;
+    --green:#1d9e62; --red:#d92c2c;
+    --shadow:0 1px 3px rgba(120,40,70,.13);
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{background:var(--bg);color:var(--ink);
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",YuGothic,"Noto Sans JP",sans-serif;
+    font-size:15px;line-height:1.55;-webkit-text-size-adjust:100%;}
+  .wrap{max-width:960px;margin:0 auto;padding:0 12px calc(48px + env(safe-area-inset-bottom));}
+  header{padding:20px 4px 6px;}
+  header h1{font-size:26px;font-weight:700;color:var(--pink);margin:0 0 4px;letter-spacing:.04em;}
+  .updated{color:var(--muted);font-size:12.5px;margin:0 0 2px;}
+  .target{color:var(--muted);font-size:13px;margin:0;}
+  .legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;margin:10px 0 0;}
+  .legend .dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;}
+  .dot.start{background:var(--green);} .dot.end{background:var(--red);}
+  .chips{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 0;}
+  .chips .cap{font-size:12px;color:var(--muted);width:100%;margin-bottom:-2px;}
+  .chips button{appearance:none;border:1px solid var(--pink);background:transparent;color:var(--pink);
+    border-radius:999px;padding:6px 13px;font-size:13.5px;cursor:pointer;font-family:inherit;}
+  .chips button.active{background:var(--pink);color:#fff;}
+  .section{margin-top:26px;}
+  .section-head{font-size:20px;color:var(--pink);font-weight:700;border-bottom:2px solid var(--pink);
+    padding-bottom:4px;margin:0 0 10px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;}
+  .section-head .meta{font-size:12.5px;color:var(--muted);font-weight:400;}
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px;}
+  @media (min-width:860px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));}}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px;
+    box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0;}
+  .photo{width:100%;aspect-ratio:4/3;background:var(--pink-soft);border-radius:6px;overflow:hidden;}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block;}
+  .photo-ph{width:100%;aspect-ratio:4/3;background:var(--pink-soft);border-radius:6px;
+    display:flex;align-items:center;justify-content:center;color:var(--pink);font-size:13px;padding:10px;text-align:center;}
+  .badges{display:flex;gap:5px;flex-wrap:wrap;margin:8px 0 5px;}
+  .badge{font-size:11.5px;padding:2px 8px;border-radius:4px;background:#4a3a40;color:#fff;white-space:nowrap;}
+  .badge.fran{background:var(--pink);}
+  .dates{font-size:13px;line-height:1.6;}
+  .d-start{color:var(--green);font-weight:700;}
+  .d-end{color:var(--red);font-weight:700;}
+  .title{font-size:14.5px;font-weight:700;line-height:1.4;margin:3px 0;overflow-wrap:anywhere;}
+  .meta-line{font-size:12.5px;color:var(--ink);overflow-wrap:anywhere;}
+  .meta-line.sub{color:var(--muted);}
+  .price{font-size:13.5px;font-weight:700;margin-top:3px;}
+  .desc{font-size:12.5px;color:var(--ink);margin-top:6px;overflow-wrap:anywhere;}
+  .sign{font-size:12.5px;background:#fff8e1;border:1px solid #ecd27a;border-radius:6px;padding:6px 8px;margin-top:8px;}
+  .links{display:flex;gap:12px;margin-top:8px;font-size:12.5px;flex-wrap:wrap;}
+  .links a{color:var(--pink);text-decoration:underline;}
+  .card-actions{display:flex;gap:8px;margin-top:auto;padding-top:10px;}
+  .card-actions button{flex:1;appearance:none;border:1px solid var(--pink);background:#fff;color:var(--pink);
+    border-radius:999px;padding:8px 0;font-size:13px;cursor:pointer;font-family:inherit;}
+  .card-actions button.on{background:var(--pink);color:#fff;}
+  .empty{color:var(--muted);padding:22px 6px;font-size:14px;}
+  .error{background:#fbe9e4;border:1px solid #dfa08e;border-radius:8px;padding:12px;font-size:14px;margin:14px 0;}
+  .to-top{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:50;
+    background:var(--pink);color:#fff;border:none;border-radius:999px;padding:11px 16px;font-size:13.5px;
+    box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer;font-family:inherit;}
+  footer{margin-top:40px;color:var(--muted);font-size:12px;text-align:center;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>好きなもの発売日アラート</h1>
+    <p class="updated" id="updatedAt">読み込み中…</p>
+    <p class="target">可愛い嘘のカワウソ／パワーパフガールズ のガチャ・プライズ・コラボ・ポップアップ</p>
+    <div class="legend">
+      <span><span class="dot start"></span>開始日（緑）</span>
+      <span><span class="dot end"></span>終了日（赤）</span>
+    </div>
+  </header>
+
+  <div class="chips" id="franchiseChips">
+    <span class="cap">作品でしぼる</span>
+    <button type="button" data-franchise="all" class="active">すべて</button>
+    <button type="button" data-franchise="可愛い嘘のカワウソ">可愛い嘘のカワウソ</button>
+    <button type="button" data-franchise="パワーパフガールズ">パワーパフガールズ</button>
+  </div>
+  <div class="chips" id="kindChips">
+    <span class="cap">種類でしぼる</span>
+    <button type="button" data-kind="all" class="active">すべて</button>
+    <button type="button" data-kind="ガチャ">ガチャ</button>
+    <button type="button" data-kind="プライズ">プライズ</button>
+    <button type="button" data-kind="コラボ">コラボ</button>
+    <button type="button" data-kind="ポップアップ">ポップアップ</button>
+    <button type="button" data-kind="グッズ">グッズ</button>
+  </div>
+  <div class="chips" id="markChips">
+    <span class="cap">自分のマークでしぼる（この端末だけに保存）</span>
+    <button type="button" data-mark="all" class="active">すべて</button>
+    <button type="button" data-mark="wanted">気になる</button>
+    <button type="button" data-mark="got">ゲット済み</button>
+  </div>
+
+  <main id="app"><div class="empty">データを読み込んでいます…</div></main>
+  <footer>「気になる」「ゲット済み」はこの端末の中だけに保存されます</footer>
+</div>
+<button type="button" class="to-top" id="toTop">↑ 先頭へ戻る</button>
+
+<script>
+'use strict';
+/* ===== 純粋ロジック ===== */
+function daysBetween(a, b){ // ISO日付同士の差（日数、b - a）
+  return Math.round((new Date(b + 'T00:00:00+09:00') - new Date(a + 'T00:00:00+09:00')) / 86400000);
+}
+// 振り分け：ending（終わりが近い／終了済み）→ live（開催中・発売中）→ upcoming（始まりが近い・これから）
+function groupKeyOf(r, today){
+  if (r.endDate && r.endDate < today) return 'ending';
+  if (r.endDate && daysBetween(today, r.endDate) <= 10) return 'ending';
+  if (r.startDate && r.startDate > today) return 'upcoming';
+  return 'live';
+}
+function buildGroups(releases, today){
+  var defs = [
+    {key:'ending', label:'終わりが近いもの'},
+    {key:'live', label:'開催中・発売中'},
+    {key:'upcoming', label:'始まりが近い・これから'}
+  ];
+  return defs.map(function(d){
+    var items = (releases || []).filter(function(r){ return groupKeyOf(r, today) === d.key; });
+    if (d.key === 'ending') items.sort(function(x, y){ return String(x.endDate || '9999') < String(y.endDate || '9999') ? -1 : 1; });
+    if (d.key === 'upcoming') items.sort(function(x, y){ return String(x.startDate || '9999') < String(y.startDate || '9999') ? -1 : 1; });
+    if (d.key === 'live') items.sort(function(x, y){ return String(y.startDate || '') < String(x.startDate || '') ? -1 : 1; });
+    return {key: d.key, label: d.label, items: items};
+  }).filter(function(g){ return g.items.length > 0; });
+}
+function toggleMarkMap(marks, id, which){
+  var next = {};
+  Object.keys(marks || {}).forEach(function(k){ next[k] = {wanted: !!marks[k].wanted, got: !!marks[k].got}; });
+  if (!next[id]) next[id] = {wanted: false, got: false};
+  next[id][which] = !next[id][which];
+  if (!next[id].wanted && !next[id].got) delete next[id];
+  return next;
+}
+var Core = {daysBetween: daysBetween, groupKeyOf: groupKeyOf, buildGroups: buildGroups, toggleMarkMap: toggleMarkMap};
+if (typeof module !== 'undefined' && module.exports) { module.exports = Core; }
+
+/* ===== ブラウザ側 ===== */
+if (typeof document !== 'undefined') {
+(function(){
+  var LS_MARKS = 'wifeFavorites.marks.v1';
+  function loadMarks(){ try { var v = localStorage.getItem(LS_MARKS); return v ? JSON.parse(v) : {}; } catch(e){ return {}; } }
+  function saveMarks(m){ try { localStorage.setItem(LS_MARKS, JSON.stringify(m)); } catch(e){} }
+  var marks = loadMarks();
+  var DATA = null;
+  var fFranchise = 'all', fKind = 'all', fMark = 'all';
+
+  function esc(s){
+    return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+      .replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+  }
+  function fmtDateJP(iso){
+    if (!iso) return '';
+    var p = iso.split('-');
+    return Number(p[1]) + '月' + Number(p[2]) + '日';
+  }
+  function todayJST(){
+    var now = new Date(new Date().toLocaleString('en-US', {timeZone: 'Asia/Tokyo'}));
+    return now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
+  }
+  function passes(r){
+    if (fFranchise !== 'all' && r.franchise !== fFranchise) return false;
+    if (fKind !== 'all' && r.kind !== fKind) return false;
+    if (fMark !== 'all'){
+      var m = marks[r.id] || {};
+      if (fMark === 'wanted' && !m.wanted) return false;
+      if (fMark === 'got' && !m.got) return false;
+    }
+    return true;
+  }
+  function cardHtml(r, today){
+    var m = marks[r.id] || {wanted: false, got: false};
+    var h = '<article class="card">';
+    if (r.imageUrl) h += '<div class="photo"><img src="' + esc(r.imageUrl) + '" alt="" loading="lazy" onerror="this.parentNode.style.display=\'none\'"></div>';
+    else h += '<div class="photo-ph">' + esc(r.title) + '</div>';
+    h += '<div class="badges"><span class="badge fran">' + esc(r.franchise) + '</span><span class="badge">' + esc(r.kind) + '</span></div>';
+    h += '<div class="dates">';
+    h += '<div class="d-start">開始：' + esc(r.startLabel || fmtDateJP(r.startDate) || '発売中') + '</div>';
+    if (r.endDate) h += '<div class="d-end">終了：' + esc(fmtDateJP(r.endDate)) + (r.endDate < today ? '（終了済み）' : '') + '</div>';
+    h += '</div>';
+    h += '<div class="title">' + esc(r.title) + '</div>';
+    if (r.maker) h += '<div class="meta-line sub">' + esc(r.maker) + '</div>';
+    if (r.venue) h += '<div class="meta-line">会場：' + esc(r.venue) + '</div>';
+    if (r.price) h += '<div class="price">' + esc(r.price) + '</div>';
+    if (r.description) h += '<div class="desc">' + esc(r.description) + '</div>';
+    if (r.signNote) h += '<div class="sign">入荷の兆候：' + esc(r.signNote) + (r.signUrl ? ' <a href="' + esc(r.signUrl) + '" target="_blank" rel="noopener">見る</a>' : '') + '</div>';
+    h += '<div class="links">';
+    if (r.sourceUrl) h += '<a href="' + esc(r.sourceUrl) + '" target="_blank" rel="noopener">出典：' + esc(r.sourceName || '公式ページ') + '</a>';
+    h += '</div>';
+    h += '<div class="card-actions">';
+    h += '<button type="button" data-action="wanted" data-id="' + esc(r.id) + '" class="' + (m.wanted ? 'on' : '') + '">' + (m.wanted ? '気になる ✓' : '気になる') + '</button>';
+    h += '<button type="button" data-action="got" data-id="' + esc(r.id) + '" class="' + (m.got ? 'on' : '') + '">' + (m.got ? 'ゲット済み ✓' : 'ゲット済み') + '</button>';
+    h += '</div></article>';
+    return h;
+  }
+  function render(){
+    var app = document.getElementById('app');
+    if (!DATA){ app.innerHTML = '<div class="empty">データを読み込んでいます…</div>'; return; }
+    var today = DATA.today || todayJST();
+    var list = DATA.releases.filter(passes);
+    if (!list.length){ app.innerHTML = '<div class="empty">条件に合うものがありません。</div>'; return; }
+    var groups = buildGroups(list, today);
+    app.innerHTML = groups.map(function(g){
+      return '<section class="section"><h2 class="section-head">' + esc(g.label) +
+        '<span class="meta">' + g.items.length + '件</span></h2><div class="grid">' +
+        g.items.map(function(r){ return cardHtml(r, today); }).join('') + '</div></section>';
+    }).join('');
+  }
+  function chipWire(id, attr, set){
+    document.getElementById(id).addEventListener('click', function(e){
+      var b = e.target.closest('button[data-' + attr + ']');
+      if (!b) return;
+      set(b.dataset[attr]);
+      this.querySelectorAll('button').forEach(function(x){ x.classList.toggle('active', x === b); });
+      render();
+    });
+  }
+  chipWire('franchiseChips', 'franchise', function(v){ fFranchise = v; });
+  chipWire('kindChips', 'kind', function(v){ fKind = v; });
+  chipWire('markChips', 'mark', function(v){ fMark = v; });
+  document.getElementById('app').addEventListener('click', function(e){
+    var b = e.target.closest('[data-action]');
+    if (!b) return;
+    var id = Number(b.dataset.id);
+    marks = toggleMarkMap(marks, id, b.dataset.action);
+    saveMarks(marks);
+    render();
+  });
+  document.getElementById('toTop').addEventListener('click', function(){ window.scrollTo({top: 0, behavior: 'smooth'}); });
+
+  fetch('data/releases.json', {cache: 'no-store'})
+    .then(function(r){ if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function(json){
+      DATA = Array.isArray(json) ? {releases: json} : json;
+      if (!DATA.releases) DATA.releases = [];
+      if (!DATA.today) DATA.today = todayJST();
+      var ua = document.getElementById('updatedAt');
+      if (DATA.updatedAt){
+        var d = new Date(DATA.updatedAt);
+        ua.textContent = '最終更新：' + d.toLocaleString('ja-JP', {timeZone: 'Asia/Tokyo', year: 'numeric', month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit'});
+      } else ua.textContent = '';
+      render();
+    })
+    .catch(function(err){
+      document.getElementById('updatedAt').textContent = '';
+      document.getElementById('app').innerHTML = '<div class="error">データを読み込めませんでした（' + esc(err.message) + '）。通信環境を確認して、ページを再読み込みしてください。</div>';
+    });
+  render();
+})();
+}
+</script>
+</body>
+</html>
