@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T20:17:00+09:00",
+ "updatedAt": "2026-12-14T05:41:43+09:00",
  "releases": [
   {
    "id": 1,
@@ -73,8 +73,8 @@
    "description": "クレーンゲーム景品。全国のゲームセンターに順次登場（導入約281店舗と集計サイトに掲載）。",
    "sourceName": "キャラグー（プライズまとめ）",
    "sourceUrl": "https://charagoo.jp/powerpuffgirls-prize/",
-   "signNote": null,
-   "signUrl": null,
+   "signNote": "入荷情報サイト「キャラグー」のモーリーファンタジーさくら店のページに、いま置いてある商品として掲載されている。",
+   "signUrl": "https://charagoo.jp/shop/tochigi/fef788f8ec/",
    "imageUrl": "https://charagoo.jp/wp-content/uploads/2026/11/668w_668h-142.jpg"
   },
   {
@@ -130,8 +130,8 @@
    "description": "クレーンゲーム景品。登場したばかり。全国のゲームセンターで獲得できる。",
    "sourceName": "キャラグー（プライズまとめ）",
    "sourceUrl": "https://charagoo.jp/powerpuffgirls-prize/",
-   "signNote": null,
-   "signUrl": null,
+   "signNote": "入荷情報サイト「キャラグー」のベネクス川崎店のページに、いま置いてある商品として掲載されている。",
+   "signUrl": "https://charagoo.jp/shop/kanagawa/72ad80b344/",
    "imageUrl": "https://charagoo.jp/wp-content/uploads/2026/11/668w_668h-143.jpg"
   },
   {
@@ -225,8 +225,8 @@
    "description": "ぬいぐるみと一緒のガールズをデザインしたフィギュアのカプセルトイ。",
    "sourceName": "キャラグー（ガチャまとめ）",
    "sourceUrl": "https://charagoo.jp/powerpuffgirls-capsuletoy/",
-   "signNote": null,
-   "signUrl": null,
+   "signNote": "入荷情報サイト「ガチャガチャアイランド」の大宮の入荷情報に、2026/12/12付でタイトーステーション大宮店の入荷商品として掲載されている。",
+   "signUrl": "https://gacha-island.jp/shops/saitama/?area=omiya",
    "imageUrl": "https://charagoo.jp/wp-content/uploads/2026/11/Y096457_b.jpg"
   },
   {
@@ -304,6 +304,25 @@
    "signNote": null,
    "signUrl": null,
    "imageUrl": "https://marimocraft.co.jp/cms_mJ7HNb4c/wp-content/uploads/2026/10/kawauso_A1-item-list_01_fix.jpg"
+  },
+  {
+   "id": 17,
+   "title": "パワーパフ ガールズ マスコット ～ウェスタン～",
+   "franchise": "パワーパフガールズ",
+   "kind": "プライズ",
+   "maker": "セガプライズ",
+   "price": null,
+   "venue": null,
+   "prefecture": null,
+   "startDate": "2026-11-13",
+   "startLabel": "2026年11月13日より順次",
+   "endDate": null,
+   "description": "セガプライズのプライズマスコット。ウェスタンスタイルの衣装がポイントで、全3種（ブロッサム、バブルス、バターカップ）。サイズは全長約8×5×12cm。",
+   "sourceName": "dtimes.jp",
+   "sourceUrl": "https://dtimes.jp/post-1403208/",
+   "signNote": null,
+   "signUrl": null,
+   "imageUrl": "https://dtimes.jp/wp-content/uploads/2026/09/dtimes-engine-7532415c17d186fb4878fa3ed1a5be51-20260927-357500.jpg"
   }
  ]
 }
