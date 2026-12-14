@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T05:41:43+09:00",
+ "updatedAt": "2026-12-15T05:42:31+09:00",
  "releases": [
   {
    "id": 1,
@@ -73,8 +73,8 @@
    "description": "クレーンゲーム景品。全国のゲームセンターに順次登場（導入約281店舗と集計サイトに掲載）。",
    "sourceName": "キャラグー（プライズまとめ）",
    "sourceUrl": "https://charagoo.jp/powerpuffgirls-prize/",
-   "signNote": "入荷情報サイト「キャラグー」のモーリーファンタジーさくら店のページに、いま置いてある商品として掲載されている。",
-   "signUrl": "https://charagoo.jp/shop/tochigi/fef788f8ec/",
+   "signNote": "入荷情報サイト「キャラグー」で、モーリーファンタジー水戸内原店にいま置いてある商品として掲載されている。X由来の告知ではない。",
+   "signUrl": "https://charagoo.jp/shop/ibaraki/3c7067d20f/",
    "imageUrl": "https://charagoo.jp/wp-content/uploads/2026/11/668w_668h-142.jpg"
   },
   {
@@ -92,8 +92,8 @@
    "description": "クレーンゲーム景品。全国のゲームセンターに順次登場（導入約387店舗と集計サイトに掲載）。",
    "sourceName": "キャラグー（プライズまとめ）",
    "sourceUrl": "https://charagoo.jp/powerpuffgirls-prize/",
-   "signNote": null,
-   "signUrl": null,
+   "signNote": "入荷情報サイト「キャラグー」で、プラサカプコン横須賀店にいま置いてあるパワーパフ ガールズの商品として掲載されている。X由来の告知ではない。",
+   "signUrl": "https://charagoo.jp/shop/kanagawa/5d16728b9e/",
    "imageUrl": "https://charagoo.jp/wp-content/uploads/2026/11/668w_668h-141.jpg"
   },
   {
@@ -130,7 +130,7 @@
    "description": "クレーンゲーム景品。登場したばかり。全国のゲームセンターで獲得できる。",
    "sourceName": "キャラグー（プライズまとめ）",
    "sourceUrl": "https://charagoo.jp/powerpuffgirls-prize/",
-   "signNote": "入荷情報サイト「キャラグー」のベネクス川崎店のページに、いま置いてある商品として掲載されている。",
+   "signNote": "入荷情報サイト「キャラグー」で、ベネクス川崎店にいま置いてある商品として、2026年12月10日の日付とともに掲載されている。X由来の告知ではない。",
    "signUrl": "https://charagoo.jp/shop/kanagawa/72ad80b344/",
    "imageUrl": "https://charagoo.jp/wp-content/uploads/2026/11/668w_668h-143.jpg"
   },
@@ -320,9 +320,28 @@
    "description": "セガプライズのプライズマスコット。ウェスタンスタイルの衣装がポイントで、全3種（ブロッサム、バブルス、バターカップ）。サイズは全長約8×5×12cm。",
    "sourceName": "dtimes.jp",
    "sourceUrl": "https://dtimes.jp/post-1403208/",
+   "signNote": "入荷情報サイト「キャラグー」で、CAPCOMIX あべのHOOP店にいま置いてある商品として、2026年11月13日の日付とともに掲載されている。X由来の告知ではない。",
+   "signUrl": "https://charagoo.jp/shop/osaka/1cc19282f1/",
+   "imageUrl": "https://dtimes.jp/wp-content/uploads/2026/09/dtimes-engine-7532415c17d186fb4878fa3ed1a5be51-20260927-357500.jpg"
+  },
+  {
+   "id": 18,
+   "title": "パワーパフ ガールズ ブリスターチャームコレクション",
+   "franchise": "パワーパフガールズ",
+   "kind": "ガチャ",
+   "maker": "バンダイ",
+   "price": null,
+   "venue": null,
+   "prefecture": null,
+   "startDate": null,
+   "startLabel": "2026年11月第4週",
+   "endDate": null,
+   "description": "バンダイのガシャポンで再販。ブリスターパッケージ付きチャームの中にブロッサム、バブルス、バターカップのミニフィギュアが入った全6種類の商品。",
+   "sourceName": "電撃ホビーウェブ",
+   "sourceUrl": "https://hobby.dengeki.com/news/3232348/",
    "signNote": null,
    "signUrl": null,
-   "imageUrl": "https://dtimes.jp/wp-content/uploads/2026/09/dtimes-engine-7532415c17d186fb4878fa3ed1a5be51-20260927-357500.jpg"
+   "imageUrl": "https://hobby.dengeki.com/ss/hobby/2026/11/1000241566_1_Gc6FOrOYTDMzkcS4TBvw4WgvSZcWA-Lo_yA1V3J9XLe-0k9HHT1Fra_gG7l8Vd9r0.jpg"
   }
  ]
 }
