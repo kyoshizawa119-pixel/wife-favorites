@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T05:42:31+09:00",
+ "updatedAt": "2026-12-16T05:41:30+09:00",
  "releases": [
   {
    "id": 1,
@@ -73,8 +73,8 @@
    "description": "クレーンゲーム景品。全国のゲームセンターに順次登場（導入約281店舗と集計サイトに掲載）。",
    "sourceName": "キャラグー（プライズまとめ）",
    "sourceUrl": "https://charagoo.jp/powerpuffgirls-prize/",
-   "signNote": "入荷情報サイト「キャラグー」で、モーリーファンタジー水戸内原店にいま置いてある商品として掲載されている。X由来の告知ではない。",
-   "signUrl": "https://charagoo.jp/shop/ibaraki/3c7067d20f/",
+   "signNote": "入荷情報サイトで、モーリーファンタジーソコラ南行徳店にいま置いてある商品として掲載されている。設置情報の更新は2026-12-15とされている。",
+   "signUrl": "https://charagoo.jp/shop/chiba/f9b3ec98bd/",
    "imageUrl": "https://charagoo.jp/wp-content/uploads/2026/11/668w_668h-142.jpg"
   },
   {
@@ -92,8 +92,8 @@
    "description": "クレーンゲーム景品。全国のゲームセンターに順次登場（導入約387店舗と集計サイトに掲載）。",
    "sourceName": "キャラグー（プライズまとめ）",
    "sourceUrl": "https://charagoo.jp/powerpuffgirls-prize/",
-   "signNote": "入荷情報サイト「キャラグー」で、プラサカプコン横須賀店にいま置いてあるパワーパフ ガールズの商品として掲載されている。X由来の告知ではない。",
-   "signUrl": "https://charagoo.jp/shop/kanagawa/5d16728b9e/",
+   "signNote": "入荷情報サイトで、入荷予定が2026年12月15日とされ、取扱店舗として北海道・東北だけでも63店舗が掲載されている。",
+   "signUrl": "https://charagoo.jp/prize/item/eab12f06a9e0/",
    "imageUrl": "https://charagoo.jp/wp-content/uploads/2026/11/668w_668h-141.jpg"
   },
   {
@@ -111,8 +111,8 @@
    "description": "クレーンゲーム景品のぬいぐるみマスコット。集計サイトにより登場日表記が12/11と12/18で異なるため、店舗ごとの入荷日はセガ公式や店舗で要確認。",
    "sourceName": "キャラグー（プライズまとめ）",
    "sourceUrl": "https://charagoo.jp/powerpuffgirls-prize/",
-   "signNote": null,
-   "signUrl": null,
+   "signNote": "入荷情報サイトで、ＷｏｎｄｅｒＧＯＯ 鹿島店にいま置いてあるパワーパフ ガールズの商品として「パワーパフガールズマスコット～ウィンタ」で始まる商品名が掲載されている。設置情報の更新は2026-12-15とされている。",
+   "signUrl": "https://charagoo.jp/shop/ibaraki/0ccb851cf1/",
    "imageUrl": "https://charagoo.jp/wp-content/uploads/2026/11/K121234_01.webp"
   },
   {
