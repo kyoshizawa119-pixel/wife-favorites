@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T05:41:30+09:00",
+ "updatedAt": "2026-12-17T05:41:37+09:00",
  "releases": [
   {
    "id": 1,
@@ -73,8 +73,8 @@
    "description": "クレーンゲーム景品。全国のゲームセンターに順次登場（導入約281店舗と集計サイトに掲載）。",
    "sourceName": "キャラグー（プライズまとめ）",
    "sourceUrl": "https://charagoo.jp/powerpuffgirls-prize/",
-   "signNote": "入荷情報サイトで、モーリーファンタジーソコラ南行徳店にいま置いてある商品として掲載されている。設置情報の更新は2026-12-15とされている。",
-   "signUrl": "https://charagoo.jp/shop/chiba/f9b3ec98bd/",
+   "signNote": "入荷情報サイト「キャラグー」のモーリーファンタジーさくら店のページで、いま置いてある商品として本商品が掲載されている。根拠は入荷情報サイトで、設置情報はメーカー公式の店舗検索に基づくとされ、X由来ではない。",
+   "signUrl": "https://charagoo.jp/shop/tochigi/fef788f8ec/",
    "imageUrl": "https://charagoo.jp/wp-content/uploads/2026/11/668w_668h-142.jpg"
   },
   {
@@ -130,7 +130,7 @@
    "description": "クレーンゲーム景品。登場したばかり。全国のゲームセンターで獲得できる。",
    "sourceName": "キャラグー（プライズまとめ）",
    "sourceUrl": "https://charagoo.jp/powerpuffgirls-prize/",
-   "signNote": "入荷情報サイト「キャラグー」で、ベネクス川崎店にいま置いてある商品として、2026年12月10日の日付とともに掲載されている。X由来の告知ではない。",
+   "signNote": "入荷情報サイト「キャラグー」のベネクス川崎店のページで、いま置いてある商品として本商品が2026年12月10日付で掲載されている。根拠は入荷情報サイトで、設置情報はメーカー公式の店舗検索に基づくとされ、X由来ではない。",
    "signUrl": "https://charagoo.jp/shop/kanagawa/72ad80b344/",
    "imageUrl": "https://charagoo.jp/wp-content/uploads/2026/11/668w_668h-143.jpg"
   },
