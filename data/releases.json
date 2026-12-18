@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T05:41:44+09:00",
+ "updatedAt": "2026-12-19T05:42:13+09:00",
  "releases": [
   {
    "id": 1,
@@ -73,7 +73,7 @@
    "description": "クレーンゲーム景品。全国のゲームセンターに順次登場（導入約281店舗と集計サイトに掲載）。",
    "sourceName": "キャラグー（プライズまとめ）",
    "sourceUrl": "https://charagoo.jp/powerpuffgirls-prize/",
-   "signNote": "入荷情報サイト「キャラグー」で、モーリーファンタジーさくら店にいま置いてある商品として掲載されている。X由来の情報ではない.",
+   "signNote": "入荷情報サイト「キャラグー」で、モーリーファンタジーさくら店にいま置いてある商品として掲載されている。X由来の情報ではない。",
    "signUrl": "https://charagoo.jp/shop/tochigi/fef788f8ec/",
    "imageUrl": "https://charagoo.jp/wp-content/uploads/2026/11/668w_668h-142.jpg"
   },
@@ -130,8 +130,8 @@
    "description": "クレーンゲーム景品。登場したばかり。全国のゲームセンターで獲得できる。",
    "sourceName": "キャラグー（プライズまとめ）",
    "sourceUrl": "https://charagoo.jp/powerpuffgirls-prize/",
-   "signNote": "入荷情報サイト「キャラグー」で、ベネクス川越店の商品として2026年12月10日付で掲載されている。X由来の情報ではない.",
-   "signUrl": "https://charagoo.jp/shop/saitama/0d9cc3a33f/",
+   "signNote": "入荷情報サイト「キャラグー」のベネクス川崎店ページに、いま置いてある商品として本商品が2026年12月10日付で掲載されている。X由来の兆候とは書かない。",
+   "signUrl": "https://charagoo.jp/shop/kanagawa/72ad80b344/",
    "imageUrl": "https://charagoo.jp/wp-content/uploads/2026/11/668w_668h-143.jpg"
   },
   {
@@ -225,7 +225,7 @@
    "description": "ぬいぐるみと一緒のガールズをデザインしたフィギュアのカプセルトイ。",
    "sourceName": "キャラグー（ガチャまとめ）",
    "sourceUrl": "https://charagoo.jp/powerpuffgirls-capsuletoy/",
-   "signNote": "入荷情報サイト「ガチャガチャアイランド」の町田の最新入荷情報で、2026/12/17にシルクハット町田モディとGiGO町田への入荷が掲載されている。X由来の情報ではない.",
+   "signNote": "入荷情報サイト「ガチャガチャアイランド」の町田の最新入荷情報で、2026/12/17にシルクハット町田モディとGiGO町田への入荷が掲載されている。X由来の情報ではない。",
    "signUrl": "https://gacha-island.jp/shops/tokyo/?area=machida",
    "imageUrl": "https://charagoo.jp/wp-content/uploads/2026/11/Y096457_b.jpg"
   },
@@ -244,7 +244,7 @@
    "description": "オンラインクレーンゲーム「トレバ」に新景品として投入されたマスコット（A・B・C）。自宅から狙える。",
    "sourceName": "トレバ公式お知らせ",
    "sourceUrl": "https://www.toreba.net/info/topic/info_prize/960726",
-   "signNote": "入荷情報サイトに準じるトレバ公式の景品情報で、2026/12/11に同マスコットA・B・Cが新景品として投入されたと告知されている。X由来の情報ではない.",
+   "signNote": "入荷情報サイトであるトレバ公式告知で、2026/12/11に『可愛い嘘のカワウソまる・さんかく・ばつマスコット』A・B・Cを新景品として投入したと明記されている。X由来の兆候とは書かない。",
    "signUrl": "https://www.toreba.net/en/info/topic/info_prize/960726",
    "imageUrl": null
   },
