@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T05:41:59+09:00",
+ "updatedAt": "2026-12-28T05:41:45+09:00",
  "releases": [
   {
    "id": 1,
@@ -111,8 +111,8 @@
    "description": "クレーンゲーム景品のぬいぐるみマスコット。集計サイトにより登場日表記が12/11と12/18で異なるため、店舗ごとの入荷日はセガ公式や店舗で要確認。",
    "sourceName": "キャラグー（プライズまとめ）",
    "sourceUrl": "https://charagoo.jp/powerpuffgirls-prize/",
-   "signNote": "店舗のX告知として、モーリーファンタジー公式Xが12月18日(木)より順次このマスコットが入荷すると告知している。",
-   "signUrl": "https://x.com/mollyfantasy_of/status/1999314947705503860",
+   "signNote": "入荷情報サイトのWonderGOO 鹿島店（茨城）の2026-12-27更新ページに、いま置いてある商品として掲載されている。設置情報はメーカー公式の店舗検索をもとにしていると明記されている。",
+   "signUrl": "https://charagoo.jp/shop/ibaraki/0ccb851cf1/",
    "imageUrl": "https://charagoo.jp/wp-content/uploads/2026/11/K121234_01.webp"
   },
   {
@@ -130,8 +130,8 @@
    "description": "クレーンゲーム景品。登場したばかり。全国のゲームセンターで獲得できる。",
    "sourceName": "キャラグー（プライズまとめ）",
    "sourceUrl": "https://charagoo.jp/powerpuffgirls-prize/",
-   "signNote": "X告知を集めたまとめサイト（キャラグー）に、X（旧Twitter）で入荷を告知した店舗が11件あると集計されている。",
-   "signUrl": "https://charagoo.jp/gacha/item/93e9d5c35fb6/",
+   "signNote": "入荷情報サイトのベネクス川崎店（神奈川）のページに、いま置いてある商品として2026年12月10日付で掲載されている。設置情報はメーカー公式の店舗検索をもとにしていると明記されている。",
+   "signUrl": "https://charagoo.jp/shop/kanagawa/72ad80b344/",
    "imageUrl": "https://charagoo.jp/wp-content/uploads/2026/11/668w_668h-143.jpg"
   },
   {
@@ -206,7 +206,7 @@
    "description": "名前が入ったフラットタイプのチャームコレクション。年末発売の新作ガチャ。",
    "sourceName": "キャラグー（ガチャまとめ）",
    "sourceUrl": "https://charagoo.jp/powerpuffgirls-capsuletoy/",
-   "signNote": "入荷情報サイト「ガチャガチャアイランド」に、2026/12/24付で北海道のシープラ+ 狸小路2丁目店とシープラ イオンモール札幌発寒の入荷情報が掲載されている。根拠は入荷情報サイトであり、X由来ではない。",
+   "signNote": "入荷情報サイトに、2026/12/27に北海道のシープラ イオン千歳への入荷が設置店舗・入荷情報として掲載されている。",
    "signUrl": "https://gacha-island.jp/58810/",
    "imageUrl": "https://charagoo.jp/wp-content/uploads/2026/12/1000262138_1.jpg"
   },
@@ -225,8 +225,8 @@
    "description": "ぬいぐるみと一緒のガールズをデザインしたフィギュアのカプセルトイ。",
    "sourceName": "キャラグー（ガチャまとめ）",
    "sourceUrl": "https://charagoo.jp/powerpuffgirls-capsuletoy/",
-   "signNote": "X告知を集めたまとめサイトが、X（旧Twitter）の投稿5件の告知を掲載し、Xのポストで設置・入荷を確認できた店舗を紹介している。",
-   "signUrl": "https://sukima-happy.com/?p=5006",
+   "signNote": "入荷情報サイトに、全国315店舗（40都道府県）に置いてあると掲載されている。根拠はメーカー公式の店舗検索をもとにした情報と明記されている。",
+   "signUrl": "https://charagoo.jp/gacha/item/2239d3f1a57d/",
    "imageUrl": "https://charagoo.jp/wp-content/uploads/2026/11/Y096457_b.jpg"
   },
   {
