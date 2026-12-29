@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T05:41:52+09:00",
+ "updatedAt": "2026-12-30T05:41:45+09:00",
  "releases": [
   {
    "id": 1,
@@ -130,8 +130,8 @@
    "description": "クレーンゲーム景品。登場したばかり。全国のゲームセンターで獲得できる。",
    "sourceName": "キャラグー（プライズまとめ）",
    "sourceUrl": "https://charagoo.jp/powerpuffgirls-prize/",
-   "signNote": "入荷情報サイトのベネクス川崎店（神奈川）のページに、いま置いてある商品として2026年12月10日付で掲載されている。設置情報はメーカー公式の店舗検索をもとにしていると明記されている。",
-   "signUrl": "https://charagoo.jp/shop/kanagawa/72ad80b344/",
+   "signNote": "店舗のX告知として、GiGO池袋1号館がXで「景品入荷情報」とし、パワーパフ ガールズ ボアブランケットが入荷したと告知した。",
+   "signUrl": "https://x.com/GiGO_ikebukuro1/status/2005695761792561225",
    "imageUrl": "https://charagoo.jp/wp-content/uploads/2026/11/668w_668h-143.jpg"
   },
   {
@@ -149,8 +149,8 @@
    "description": "クレーンゲーム景品のぬいぐるみマスコット。年明けの新作。",
    "sourceName": "キャラグー（プライズまとめ）",
    "sourceUrl": "https://charagoo.jp/powerpuffgirls-prize/",
-   "signNote": "X告知を集めたまとめサイト（キャラグー）に、X（旧Twitter）で入荷を告知した店舗が3件あると集計されている。",
-   "signUrl": "https://charagoo.jp/gacha/item/c40f8a6f64b8/",
+   "signNote": "店舗のX告知として、GiGO秋葉原5号館がXで景品入荷情報を告知し、12月26日（金）よりパワーパフガールズ マスコット～スター～が登場するとした。",
+   "signUrl": "https://x.com/GiGO_akihabara5/status/2004759570224755129",
    "imageUrl": "https://charagoo.jp/wp-content/uploads/2026/12/K121258_01.webp"
   },
   {
@@ -168,8 +168,8 @@
    "description": "クレーンゲーム景品。年明けの新作。",
    "sourceName": "キャラグー（プライズまとめ）",
    "sourceUrl": "https://charagoo.jp/powerpuffgirls-prize/",
-   "signNote": "X告知を集めたまとめサイト（キャラグー）に、X（旧Twitter）で入荷を告知した店舗が1件あると集計されている。",
-   "signUrl": "https://charagoo.jp/gacha/item/dcd5be1acaa8/",
+   "signNote": "X告知を集めたまとめサイト（キャラグー）が、X（旧Twitter）の店舗告知23件を確認済み（最終確認：2026年12月28日）とし、全国36店舗に置いてあるとしている。",
+   "signUrl": "https://charagoo.jp/gacha/item/49d5f02f9dc9/",
    "imageUrl": "https://charagoo.jp/wp-content/uploads/2026/12/L120603_01.webp"
   },
   {
@@ -339,8 +339,8 @@
    "description": "バンダイのガシャポンで再販。ブリスターパッケージ付きチャームの中にブロッサム、バブルス、バターカップのミニフィギュアが入った全6種類の商品。",
    "sourceName": "電撃ホビーウェブ",
    "sourceUrl": "https://hobby.dengeki.com/news/3232348/",
-   "signNote": "X告知を集めたまとめサイト（キャラグー）に、X（旧Twitter）で入荷を告知した店舗が3件あると集計されている。",
-   "signUrl": "https://charagoo.jp/gacha/item/bfb2d8d7fcab/",
+   "signNote": "X告知を集めたまとめサイト（キャラグー）が、X（旧Twitter）の店舗告知24件を確認済みとしている。",
+   "signUrl": "https://charagoo.jp/gacha/item/71fcd6b26f48/",
    "imageUrl": "https://hobby.dengeki.com/ss/hobby/2026/11/1000241566_1_Gc6FOrOYTDMzkcS4TBvw4WgvSZcWA-Lo_yA1V3J9XLe-0k9HHT1Fra_gG7l8Vd9r0.jpg"
   }
  ]
