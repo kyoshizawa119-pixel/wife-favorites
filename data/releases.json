@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T05:41:38+09:00",
+ "updatedAt": "2027-01-02T05:41:44+09:00",
  "releases": [
   {
    "id": 1,
@@ -130,8 +130,8 @@
    "description": "クレーンゲーム景品。登場したばかり。全国のゲームセンターで獲得できる。",
    "sourceName": "キャラグー（プライズまとめ）",
    "sourceUrl": "https://charagoo.jp/powerpuffgirls-prize/",
-   "signNote": "店舗のX告知として、GiGOイオンモール岡山がXでプライズ入荷情報を投稿し、その中に本商品が含まれた。",
-   "signUrl": "https://x.com/GiGO_Okayama/status/2005918569381687371",
+   "signNote": "入荷情報サイトに、ベネクス川崎店にいま置いてある商品として2026年12月10日付で掲載されている。X由来の告知ではない。",
+   "signUrl": "https://charagoo.jp/shop/kanagawa/72ad80b344/",
    "imageUrl": "https://charagoo.jp/wp-content/uploads/2026/11/668w_668h-143.jpg"
   },
   {
@@ -187,8 +187,8 @@
    "description": "リップクリームなどに付けられるフェイス型マスコットキャップチャームの第2弾。ブロッサム・バブルス・バターカップのお顔デザイン（サングラスver.含む全6種）。※リップの形状・サイズによっては装着できない場合あり。",
    "sourceName": "電撃ホビーウェブ",
    "sourceUrl": "https://hobby.dengeki.com/news/3259596/",
-   "signNote": "入荷情報サイトに、2026/12/30の北海道・ガシャポンバンダイオフィシャルショップ駿河屋札幌ノルベサ店など店舗別の入荷日が掲載されており、入荷が始まっている。X由来の情報ではなく、サイトの独自調査に基づく参考データとされている。",
-   "signUrl": "https://gacha-island.jp/58597/",
+   "signNote": "入荷情報サイトに、2026/12/31にシープラ ウィング高輪店への入荷が掲載されている。X由来の告知ではない。",
+   "signUrl": "https://gacha-island.jp/shops/tokyo/?area=shinagawa",
    "imageUrl": "https://hobby.dengeki.com/ss/hobby/2026/12/1000262060_1_Dkm8wItPagIzf05XCrOqR_WivSpeJ4_i_b0ZWgg9jBFjCG24rd_V7wmZN9B70GUiE.jpg"
   },
   {
@@ -206,7 +206,7 @@
    "description": "名前が入ったフラットタイプのチャームコレクション。年末発売の新作ガチャ。",
    "sourceName": "キャラグー（ガチャまとめ）",
    "sourceUrl": "https://charagoo.jp/powerpuffgirls-capsuletoy/",
-   "signNote": "入荷情報サイトに、2026/12/31の北海道・ガシャコココーチャンフォー北見など店舗別の入荷日が掲載されており、入荷が始まっている。X由来の情報ではなく、サイトの独自調査に基づく参考データとされている。",
+   "signNote": "入荷情報サイトに、2027/1/1にガシャポンのデパート 駿河屋 札幌ノルベサ店への入荷が掲載されている。X由来の告知ではない。",
    "signUrl": "https://gacha-island.jp/58810/",
    "imageUrl": "https://charagoo.jp/wp-content/uploads/2026/12/1000262138_1.jpg"
   },
@@ -358,6 +358,25 @@
    "description": "大好評につき待望の第2弾として、repipi armario（レピピアルマリオ）と「パワーパフ ガールズ」のスペシャルコレクションアイテムが登場。2027年1月1日より全国のレピピアルマリオ店舗および公式WEBストア and STにて発売される。",
    "sourceName": "ニコニコニュース",
    "sourceUrl": "https://news.nicovideo.jp/watch/nw20185169?from=nanime_top_news",
+   "signNote": null,
+   "signUrl": null,
+   "imageUrl": null
+  },
+  {
+   "id": 20,
+   "title": "パワーパフ ガールズ きぐるみスイング～ふわふわver.～",
+   "franchise": "パワーパフガールズ",
+   "kind": "ガチャ",
+   "maker": "バンダイ",
+   "price": "400円",
+   "venue": null,
+   "prefecture": null,
+   "startDate": null,
+   "startLabel": "2027年1月第4週",
+   "endDate": null,
+   "description": "バンダイのガチャ／カプセルトイ新作。2027年1月第4週より順次発売、メーカー価格は400円。",
+   "sourceName": "GACHA BOARD",
+   "sourceUrl": "https://gacha-board.com/en/item/gashapon-4582770140088000/",
    "signNote": null,
    "signUrl": null,
    "imageUrl": null
